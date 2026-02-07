@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>국사월드 | 메인</title>
+    <style>
+        body { font-family: 'Malgun Gothic', sans-serif; text-align: center; background-color: #fffdf0; margin: 0; padding: 0; }
+        
+        /* 헤더 디자인 */
+        header { background: #ffcc00; color: #333; padding: 50px 20px; border-bottom: 5px solid #e6b800; }
+        
+        /* 버튼들을 가로로 정렬해주는 핵심 박스 */
+        .menu-container { 
+            display: flex; 
+            justify-content: center; /* 가운데 정렬 */
+            flex-wrap: wrap;       /* 화면 좁아지면 아래로 자연스럽게 내려가게 */
+            gap: 20px;             /* 버튼 사이 간격 */
+            margin: 50px auto; 
+            max-width: 1000px;
+            padding: 0 20px;
+        }
+
+        /* 버튼 하나하나의 디자인 */
+        .menu-item { 
+            flex: 0 1 250px; /* 버튼 너비 고정 */
+            padding: 30px 20px; 
+            background: white; 
+            border: 2px solid #ffcc00; 
+            border-radius: 20px;
+            cursor: pointer; 
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .menu-item:hover { 
+            transform: translateY(-10px); 
+            background: #fffdf0; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h3 { color: #856404; margin: 0 0 10px 0; }
+        p { margin: 0; color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbcM6vX%2FbtsI8K5X5D4%2F3K8K8K8K8K8K8K8K8K8K8K%2Fimg.png" 
+         alt="국사월드 로고" 
+         style="width: 120px; height: auto; margin-bottom: 10px;"
+         onerror="this.src='https://via.placeholder.com/120x120?text=GUKSA+WORLD'">
+    
+    <h1 style="margin: 0; font-size: 1.5rem; color: #333;">GUKSA WORLD</h1>
+    <p>한국사 시험 합격을 위한 가장 빠른 길</p>
+</header>
+
+
+<div class="menu-container">
+    <div class="menu-item" onclick="location.href='prehistory.html'">
+        <h3>⚡ 10분 요약</h3>
+        <p>1강. 선사 시대 핵심 정리</p>
+    </div>
+
+    <div class="menu-item" onclick="location.href='gojoseon.html'">
+        <h3>🐻 2강 고조선</h3>
+        <p>최초의 국가와 8조법</p>
+    </div>
+
+    <div class="menu-item" onclick="alert('준비 중입니다!')">
+        <h3>✅ OX 퀴즈</h3>
+        <p>실전 감각 익히기</p>
+    </div>
+</div>
+
+</body>
+</html>
